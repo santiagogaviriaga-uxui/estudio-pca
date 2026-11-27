@@ -1,6 +1,6 @@
 // Guarda la app para que abra rápido y funcione sin conexión.
 // Sube el número de versión cuando cambies archivos.
-const CACHE = 'pca-v3';
+const CACHE = 'pca-v4';
 const ASSETS = ['./', 'index.html', 'styles.css', 'app.js', 'config.js', 'data/preguntas.json', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {

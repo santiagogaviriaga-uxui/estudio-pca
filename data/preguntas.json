@@ -882,9 +882,9 @@
    },
    "answer": "B",
    "explanation": [
-    "A medida que el avión disminuye su velocidad, la disminución de la velocidad del aire requiere un incremento del ángulo de ataque para producir la sustentación constante necesaria para mantener la altitud. La respuesta (A) es incorrecta porque si se genera más sustentación que resistencia, un incremento en el ángulo de ataque causa que el avión ascienda. La respuesta (C) es incorrecta porque el ángulo de ataque debe ser incrementado para mantener la altitud, si la velocidad del aire está siendo disminuida. La respuesta (B) es incorrecta porque ésta describe un giro con derrape. La respuesta (C) es incorrecta porque se requiere una ligera presión de oposición en los alerones para compensar la tendencia de sobregiro, no para mantener la altitud."
+    "A medida que el avión disminuye su velocidad, la disminución de la velocidad del aire requiere un incremento del ángulo de ataque para producir la sustentación constante necesaria para mantener la altitud. La respuesta (A) es incorrecta porque si se genera más sustentación que resistencia, un incremento en el ángulo de ataque causa que el avión ascienda. La respuesta (C) es incorrecta porque el ángulo de ataque debe ser incrementado para mantener la altitud, si la velocidad del aire está siendo disminuida."
    ],
-   "review": true
+   "review": false
   },
   {
    "id": 55,
