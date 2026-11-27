@@ -492,7 +492,7 @@
    },
    "answer": "C",
    "explanation": [
-    "El ala es diseñada para proveer acciones mayores que su peso, desarrollando una acción de sustentación relativamente positiva (Alta) de presión por debajo del ala y una acción de sustentación negativa (Baja) de la presión actuando encima del ala. El aumento de la velocidad del aire sobre la parte superior del ala produce la caída de presión. La diferencia de presión entre la superficie superior y la inferior no explica toda la sustentación producida. El aire también incide en la superficie inferior del ala, y la reacción de este flujo descendente hacia atrás da Iugar a una fuerza ascendente hacia delante del ala."
+    "El ala es diseñada para proveer acciones mayores que su peso, desarrollando una acción de sustentación relativamente positiva (Alta) de presión por debajo del ala y una acción de sustentación negativa (Baja) de la presión actuando encima del ala. El aumento de la velocidad del aire sobre la parte superior del ala produce la caída de presión. La diferencia de presión entre la superficie superior y la inferior no explica toda la sustentación producida. El aire también incide en la superficie inferior del ala, y la reacción de este flujo descendente hacia atrás da lugar a una fuerza ascendente hacia delante del ala."
    ],
    "review": false
   },
@@ -753,7 +753,7 @@
    },
    "answer": "C",
    "explanation": [
-    "Al realizar la transición de un vuelo nivelado a un ascenso, las fuerzas que actúan sobre el avión sufren ciertos caminos. El primer cambio, se produce cuando se aplica una contrapresión al mando del elevador. Este cambio inicial es el resultado del aumento del ángulo de ataque que se produce cuando se eleva la actitud de cabeceo del avión. Esto da a Iugar a una actitud de ascenso. Cuando se establece la trayectoria de vuelo inclinada y la velocidad de ascenso, el ángulo de ataque y la sustentación correspondiente se estabilizan en el valor original."
+    "Al realizar la transición de un vuelo nivelado a un ascenso, las fuerzas que actúan sobre el avión sufren ciertos caminos. El primer cambio, se produce cuando se aplica una contrapresión al mando del elevador. Este cambio inicial es el resultado del aumento del ángulo de ataque que se produce cuando se eleva la actitud de cabeceo del avión. Esto da a lugar a una actitud de ascenso. Cuando se establece la trayectoria de vuelo inclinada y la velocidad de ascenso, el ángulo de ataque y la sustentación correspondiente se estabilizan en el valor original."
    ],
    "review": false
   },
@@ -884,7 +884,7 @@
    "explanation": [
     "A medida que el avión disminuye su velocidad, la disminución de la velocidad del aire requiere un incremento del ángulo de ataque para producir la sustentación constante necesaria para mantener la altitud. La respuesta (A) es incorrecta porque si se genera más sustentación que resistencia, un incremento en el ángulo de ataque causa que el avión ascienda. La respuesta (C) es incorrecta porque el ángulo de ataque debe ser incrementado para mantener la altitud, si la velocidad del aire está siendo disminuida. La respuesta (B) es incorrecta porque ésta describe un giro con derrape. La respuesta (C) es incorrecta porque se requiere una ligera presión de oposición en los alerones para compensar la tendencia de sobregiro, no para mantener la altitud."
    ],
-   "review": false
+   "review": true
   },
   {
    "id": 55,
@@ -1091,8 +1091,7 @@
    },
    "answer": "B",
    "explanation": [
-    "Cuando se realiza un giro con una velocidad del aire alta con un ángulo de banqueo determinado, la inercia es mayor y la componente de sustentación requerida para el giro será más alta, causando que la tasa de giro se más lenta. Por lo tanto, a un ángulo de banqueo determinado, una velocidad del aire alta hará que el radio de giro incremente por lo que el avión girara a una velocidad más lenta. Esto compens a la fuerza centrífuga añadida, permitiendo que el factor de carga siga siendo el mismo.",
-    "BANCO DE PREGUNTAS DE PILOTO COMERCIAL - AVIÓN"
+    "Cuando se realiza un giro con una velocidad del aire alta con un ángulo de banqueo determinado, la inercia es mayor y la componente de sustentación requerida para el giro será más alta, causando que la tasa de giro se más lenta. Por lo tanto, a un ángulo de banqueo determinado, una velocidad del aire alta hará que el radio de giro incremente por lo que el avión girara a una velocidad más lenta. Esto compens a la fuerza centrífuga añadida, permitiendo que el factor de carga siga siendo el mismo."
    ],
    "review": false
   },
@@ -1108,7 +1107,7 @@
    },
    "answer": "B",
    "explanation": [
-    "Si el cable de tierra del interruptor magnético está desconectado, el magneto está encendido, aunque el interruptor de encendido esté en la posición apagado. El motor podría disparar si la hélice se mueve desde fuera del avión. La respuesta (A) es incorrecta porque el motor debe detenerse cuando se gira la Ilave de encendido a la posición apagado. La respuesta (C) es incorrecta porque indica que hay un cable de tierra defectuoso."
+    "Si el cable de tierra del interruptor magnético está desconectado, el magneto está encendido, aunque el interruptor de encendido esté en la posición apagado. El motor podría disparar si la hélice se mueve desde fuera del avión. La respuesta (A) es incorrecta porque el motor debe detenerse cuando se gira la llave de encendido a la posición apagado. La respuesta (C) es incorrecta porque indica que hay un cable de tierra defectuoso."
    ],
    "review": false
   },
@@ -1270,7 +1269,7 @@
    },
    "answer": "A",
    "explanation": [
-    "La detonación o golpe es una explosión o golpe repentino en un área pequeña de la parte superior del pistón, en Iugar de la quemadura suave normal en la cámara de combustión. La respuesta (B) es incorrecta porque la detonación puede ocurrir con una mezcla de combustible demasiado pobre y una pérdida de potencia. La respuesta (C) es incorrecta porque describe la pre-ignición."
+    "La detonación o golpe es una explosión o golpe repentino en un área pequeña de la parte superior del pistón, en lugar de la quemadura suave normal en la cámara de combustión. La respuesta (B) es incorrecta porque la detonación puede ocurrir con una mezcla de combustible demasiado pobre y una pérdida de potencia. La respuesta (C) es incorrecta porque describe la pre-ignición."
    ],
    "review": false
   },
@@ -1449,7 +1448,7 @@
    },
    "answer": "C",
    "explanation": [
-    "La detonación es una explosión o impacto repentino en un área pequeña de la parte superior del pistón, en Iugar de la combustión suave normal en la cámara de combustión. Puede ser causado por combustible de baja calidad o una mezcla pobre."
+    "La detonación es una explosión o impacto repentino en un área pequeña de la parte superior del pistón, en lugar de la combustión suave normal en la cámara de combustión. Puede ser causado por combustible de baja calidad o una mezcla pobre."
    ],
    "review": false
   },
@@ -1657,8 +1656,7 @@
    },
    "answer": "B",
    "explanation": [
-    "En esta situación, el piloto debe apuntar al extremo cercano de la pista, debido a que el viento de cola aumenta la velocidad de tierra de la aeronave.",
-    "BANCO DE PREGUNTAS DE PILOTO COMERCIAL - AVIÓN"
+    "En esta situación, el piloto debe apuntar al extremo cercano de la pista, debido a que el viento de cola aumenta la velocidad de tierra de la aeronave."
    ],
    "review": false
   },
@@ -1739,7 +1737,7 @@
    },
    "answer": "A",
    "explanation": [
-    "VLE es la velocidad máxima con el tren de aterrizaje extendido. La respuesta (B) es incorrecta porque VLo es la velocidad máxima para la operación del tren de aterrizaje. La respuesta (C) es incorrecta porque la velocidad máxima con los flaps de borde de ataque extendidos no está definida."
+    "VLE es la velocidad máxima con el tren de aterrizaje extendido. La respuesta (B) es incorrecta porque VLO es la velocidad máxima para la operación del tren de aterrizaje. La respuesta (C) es incorrecta porque la velocidad máxima con los flaps de borde de ataque extendidos no está definida."
    ],
    "review": false
   },
@@ -1755,7 +1753,7 @@
    },
    "answer": "B",
    "explanation": [
-    "VHE es la velocidad de nunca exceder. La respuesta (A) es incorrecta porque esta velocidad no está definida. La respuesta (C) es incorrecta porque es VLE."
+    "VNE es la velocidad de nunca exceder. La respuesta (A) es incorrecta porque esta velocidad no está definida. La respuesta (C) es incorrecta porque es VLE."
    ],
    "review": false
   },
@@ -1851,7 +1849,7 @@
    },
    "answer": "C",
    "explanation": [
-    "El número Mach crítico es el límite entre el vuelo subsónico y transónico. Cuando se forman ondas de choque en la aeronave, puede ocurrir una separación del flujo de aire seguida de un buffet y dificultades de control de la aeronave. Las ondas de choque, el buffet y la separación del flujo de aire tienen Iugar por encima del número Mach crítico."
+    "El número Mach crítico es el límite entre el vuelo subsónico y transónico. Cuando se forman ondas de choque en la aeronave, puede ocurrir una separación del flujo de aire seguida de un buffet y dificultades de control de la aeronave. Las ondas de choque, el buffet y la separación del flujo de aire tienen lugar por encima del número Mach crítico."
    ],
    "review": false
   },
@@ -2030,7 +2028,7 @@
    },
    "answer": "B",
    "explanation": [
-    "La velocidad máxima de crucero estructural (VHo) es una velocidad tal, que de excederse el factor de carga límite, se pueden producir deformaciones permanentes a la estructura de la aeronave. Esta es la velocidad máxima para la operación normal. La respuesta (A) es incorrecta porque la velocidad de maniobra (VA) es la velocidad máxima para maniobras abruptas. La respuesta (C) es incorrecta porque el arco amarillo identifica el rango donde solo se recomienda volar con aire en calma."
+    "La velocidad máxima de crucero estructural (VNO) es una velocidad tal, que de excederse el factor de carga límite, se pueden producir deformaciones permanentes a la estructura de la aeronave. Esta es la velocidad máxima para la operación normal. La respuesta (A) es incorrecta porque la velocidad de maniobra (VA) es la velocidad máxima para maniobras abruptas. La respuesta (C) es incorrecta porque el arco amarillo identifica el rango donde solo se recomienda volar con aire en calma."
    ],
    "review": false
   },
@@ -2126,8 +2124,7 @@
    },
    "answer": "B",
    "explanation": [
-    "Las entradas pitot-estáticas son recibidas por la computadora de datos de aire (ADC). Si el ADC falla, el indicador de velocidad se verá afectado.",
-    "BANCO DE PREGUNTAS DE PILOTO COMERCIAL - AVIÓN"
+    "Las entradas pitot-estáticas son recibidas por la computadora de datos de aire (ADC). Si el ADC falla, el indicador de velocidad se verá afectado."
    ],
    "review": false
   },
@@ -2414,7 +2411,7 @@
     "(5)",
     "si está provista de equipos de radio, la licencia de la estación de radio de la aeronave.",
     "(6)",
-    "si lleva pasajeros, una Iista de sus nombres, lugares de embarque y destino.",
+    "si lleva pasajeros, una lista de sus nombres, lugares de embarque y destino.",
     "(7)",
     "si transporta carga, un manifiesto y declaraciones detalladas de la carga.",
     "(8)",
@@ -2652,7 +2649,7 @@
    },
    "answer": "C",
    "explanation": [
-    "El piloto al mando de un avión deberá, antes de iniciar un vuelo, estar familiarizado con: (1) El manual de vuelo del avión o el documento equivalente. (2) Con cualquier placa, Iista, marca de instrumento o cualquiera combinación de ellos que contenga las limitaciones de operación prescritas por el Estado de diseño o de fabricación para cada avión del explotador. [LAR 91.1945"
+    "El piloto al mando de un avión deberá, antes de iniciar un vuelo, estar familiarizado con: (1) El manual de vuelo del avión o el documento equivalente. (2) Con cualquier placa, lista, marca de instrumento o cualquiera combinación de ellos que contenga las limitaciones de operación prescritas por el Estado de diseño o de fabricación para cada avión del explotador. [LAR 91.1945"
    ],
    "review": false
   },
@@ -2904,11 +2901,11 @@
    "options": {
     "A": "La aeronave puede volar para cualquier vuelo siempre que el tiempo en servicio no haya excedido las 110 horas.",
     "B": "La aeronave puede enviarse para un vuelo de cualquier duración siempre que no se hayan excedido las 100 horas en el momento de la salida.",
-    "C": "El límite de 100 horas puede excederse en no más de 10 horas si es necesario para llegar a un Iugar en el que se pueda realizar la inspección."
+    "C": "El límite de 100 horas puede excederse en no más de 10 horas si es necesario para llegar a un lugar en el que se pueda realizar la inspección."
    },
    "answer": "C",
    "explanation": [
-    "El límite de 100 horas puede excederse en no más de 10 horas si es neces ario para llegar a un Iugar donde se puede realizar la inspección. El exceso de tiempo, sin embargo, se incluye en el cálculo de las próximas 100 horas de tiempo en servicio. La respuesta (A) es incorrecta porque el período de gracia de 10 horas solo se aplica al transporte de una aeronave a una instalación de mantenimiento, para la inspección de 100 horas. La respuesta (B) es incorrecta porque el período de gracia de 10 horas solo se aplica al transporte de un avión a una instalación de mantenimiento, para la inspección de 100 horas. (LAR 43)."
+    "El límite de 100 horas puede excederse en no más de 10 horas si es neces ario para llegar a un lugar donde se puede realizar la inspección. El exceso de tiempo, sin embargo, se incluye en el cálculo de las próximas 100 horas de tiempo en servicio. La respuesta (A) es incorrecta porque el período de gracia de 10 horas solo se aplica al transporte de una aeronave a una instalación de mantenimiento, para la inspección de 100 horas. La respuesta (B) es incorrecta porque el período de gracia de 10 horas solo se aplica al transporte de un avión a una instalación de mantenimiento, para la inspección de 100 horas. (LAR 43)."
    ],
    "review": false
   },
@@ -2925,7 +2922,7 @@
    "answer": "B",
    "explanation": [
     "La anual se considera la inspección más rigurosa y puede sustituirse por la de 100 horas, no al revés.",
-    "La respuesta (A) es incorrecta porque una inspección anual puede sustituirse por una inspección de 100 horas. La respuesta (C) es incorrecta porque se puede realizar una inspección progresiva en Iugar de una inspección anual. (LAR 43)."
+    "La respuesta (A) es incorrecta porque una inspección anual puede sustituirse por una inspección de 100 horas. La respuesta (C) es incorrecta porque se puede realizar una inspección progresiva en lugar de una inspección anual. (LAR 43)."
    ],
    "review": false
   },
@@ -2989,7 +2986,7 @@
    },
    "answer": "A",
    "explanation": [
-    "Ninguna persona puede usar un transpondedor ATC a menos que, dentro de los 24 meses calendario anteriores, ese transpondedor ATC haya sido probado, inspeccionado y se haya determinado que CUmple con las regulaciones. [LAR 91.1110(f)(3J1"
+    "Ninguna persona puede usar un transpondedor ATC a menos que, dentro de los 24 meses calendario anteriores, ese transpondedor ATC haya sido probado, inspeccionado y se haya determinado que cumple con las regulaciones. [LAR 91.1110(f)(3J1"
    ],
    "review": false
   },
@@ -3156,8 +3153,7 @@
    },
    "answer": "A",
    "explanation": [
-    "El piloto está viendo la baliza giratoria y la luz blanca en la cola. El otro avión se aleja. La respuesta (B) es incorrecta porque vería una luz roja fija si el otro avión cruzara a su izquierda. La respuesta (C) es incorrecta porque vería las luces de posición de la punta del ala tanto roja como verde si el otro avión se acercara a usted de frente. (LAR 91 Apéndice C).",
-    "BANCO DE PREGUNTAS DE PILOTO COMERCIAL - AVIÓN"
+    "El piloto está viendo la baliza giratoria y la luz blanca en la cola. El otro avión se aleja. La respuesta (B) es incorrecta porque vería una luz roja fija si el otro avión cruzara a su izquierda. La respuesta (C) es incorrecta porque vería las luces de posición de la punta del ala tanto roja como verde si el otro avión se acercara a usted de frente. (LAR 91 Apéndice C)."
    ],
    "review": false
   },
@@ -4213,7 +4209,7 @@
    "question": "¿Los pasajeros de un vuelo chárter han llegado casi una hora tarde a un vuelo que requiere reserva. Cuál de las siguientes alternativas ilustra mejor la reacción de ANTIAUTORIDAD?",
    "options": {
     "A": "Estas reglas de reserva no se aplican a este vuelo.",
-    "B": "Si el piloto se apresura, es posible que aún Ilegue a tiempo.",
+    "B": "Si el piloto se apresura, es posible que aún llegue a tiempo.",
     "C": "El piloto no puede evitar que los pasajeros lleguen tarde."
    },
    "answer": "A",
@@ -4458,8 +4454,7 @@
    },
    "answer": "A",
    "explanation": [
-    "Una barra de demarcación delimita una pista con un umbral desplazado de una pista explosiva, una parada o una calle de rodaje que precede a la pista. Una barra de demarcación tiene 3 pies (1 m) de ancho y es amarilla, ya que no está ubicada en la pista.",
-    "BANCO DE PREGUNTAS DE PILOTO COMERCIAL - AVIÓN"
+    "Una barra de demarcación delimita una pista con un umbral desplazado de una pista explosiva, una parada o una calle de rodaje que precede a la pista. Una barra de demarcación tiene 3 pies (1 m) de ancho y es amarilla, ya que no está ubicada en la pista."
    ],
    "review": false
   },
@@ -5910,8 +5905,7 @@
    },
    "answer": "A",
    "explanation": [
-    "Las altas presiones fluyen hacia el exterior en el sentido de las agujas del reloj, por lo que el piloto ganará vientos de cola si vuela en el lado norte del sistema de altas presiones.",
-    "BANCO DE PREGUNTAS DE PILOTO COMERCIAL - AVIÓN"
+    "Las altas presiones fluyen hacia el exterior en el sentido de las agujas del reloj, por lo que el piloto ganará vientos de cola si vuela en el lado norte del sistema de altas presiones."
    ],
    "review": false
   },
@@ -6539,8 +6533,7 @@
    },
    "answer": "C",
    "explanation": [
-    "La parte cubierta del cielo del reporte indica \"SK BKN 065\", lo que significa que nubosidad del cielo está fragmentada a 6.500 pies. La respuesta (A) es incorrecta porque el límite máximo se define en la sección \"SK\" del informe. La respuesta (B) es incorrecta porque \"FL085\" detalla el nivel de vuelo al que se dio el informe, no la cobertura del cielo.",
-    "BANCO DE PREGUNTAS REGIONAL DE PILOTO COMERCIAL - AVIÓN"
+    "La parte cubierta del cielo del reporte indica \"SK BKN 065\", lo que significa que nubosidad del cielo está fragmentada a 6.500 pies. La respuesta (A) es incorrecta porque el límite máximo se define en la sección \"SK\" del informe. La respuesta (B) es incorrecta porque \"FL085\" detalla el nivel de vuelo al que se dio el informe, no la cobertura del cielo."
    ],
    "review": false
   },
@@ -6969,8 +6962,7 @@
    },
    "answer": "B",
    "explanation": [
-    "La dirección del desplazamiento y el eje longitudinal deben estar paralelos a la pista o se producirá un derrape, con posibles daños a la aeronave. La respuesta (A) es incorrecta porque la dirección de desplazamiento del avión debe ser paralela a la pista. La respuesta (C) es incorrecta porque el ala a favor del viento debe bajarse para eliminar el derrape.",
-    "BANCO DE PREGUNTAS DE PILOTO COMERCIAL - AVIÓN"
+    "La dirección del desplazamiento y el eje longitudinal deben estar paralelos a la pista o se producirá un derrape, con posibles daños a la aeronave. La respuesta (A) es incorrecta porque la dirección de desplazamiento del avión debe ser paralela a la pista. La respuesta (C) es incorrecta porque el ala a favor del viento debe bajarse para eliminar el derrape."
    ],
    "review": false
   },
@@ -6996,13 +6988,13 @@
    "topic": 9,
    "question": "¿Qué datos debe anotar en la bitácora de la aeronave o en otro registro, el piloto que realiza una comprobación operativa del VOR para operaciones IFR?",
    "options": {
-    "A": "Nombre o identificación del VOR, Iugar de la comprobación operativa, importe del error de marcación y fecha de la comprobación.",
+    "A": "Nombre o identificación del VOR, lugar de la comprobación operativa, importe del error de marcación y fecha de la comprobación.",
     "B": "Fecha del chequeo, lugar del chequeo operacional, error de marcación y firma.",
     "C": "Nombre o identificación del VOR, importe del error de porte, fecha del chequeo y firma."
    },
    "answer": "B",
    "explanation": [
-    "Cada persona que realice una comprobación operativa del VOR anotará la fecha, el Iugar, el error de marcación y firmará el registro de la aeronave u otro registro."
+    "Cada persona que realice una comprobación operativa del VOR anotará la fecha, el lugar, el error de marcación y firmará el registro de la aeronave u otro registro."
    ],
    "review": false
   },
@@ -7010,7 +7002,7 @@
    "id": 432,
    "src": 430,
    "topic": 9,
-   "question": "Cuando se navega RNAV basado en los sensores VOR/DME, la selección de un VORque no tiene servicio DME:",
+   "question": "Cuando se navega RNAV basado en los sensores VOR/DME, la selección de un VOR que no tiene servicio DME:",
    "options": {
     "A": "provocará la pérdida de la capacidad RNAV.",
     "B": "no afecta la capacidad de navegación.",
@@ -7036,7 +7028,7 @@
    "explanation": [
     "Utilizando un computador de vuelo E6B:",
     "1. Convierta 50º F a °C utilizando la tabla de conversión de temperatura que se encuentra en la parte inferior del computador de vuelo, de donde obtendrá 10°C. 2. En la casilla de la derecha \"Altitud de la densidad\", observe que la escala sobre la casilla está demarcada como temperatura del aire (°C). La escala dentro de la casilla está identificada como altitud de presión (en miles de pies). Gire el disco y coloque la altitud de presión de 12,000 pies frente a una temperatura del aire de 10°C. La altitud de densidad mostrada en la ventana de altitud de densidad es de 14,130 pies. Utilizando un CX-3:",
-    "1. En el menú FLT seleccione Altitud. 2. Introduzca una PAIt de 12,000 FT y OAT de 50º F para obtener una DAIt de 14,134 FT o aproximadamente 14,130 pies."
+    "1. En el menú FLT seleccione Altitud. 2. Introduzca una PAlt de 12,000 FT y OAT de 50º F para obtener una DAlt de 14,134 FT o aproximadamente 14,130 pies."
    ],
    "review": false
   },
@@ -7071,7 +7063,7 @@
    "explanation": [
     "Utilizando un E6B:",
     "1. Convierta 30 °F a °C utilizando la tabla de conversión de temperatura que se encuentra en la parte inferior del E6-B o del computador de vuelo CX-3. El resultado es -1°C. 2. Consulte la ventana de la derecha \"Altitud de la densidad\". Observe que la escala sobre la casilla etiquetada como temperatura del aire (°C). La escala dentro de la propia casilla está etiquetada como altitud de presión (en miles de pies). Gire el disco y coloque la altitud de presión de 6,000 pies frente a una temperatura del aire de -1°C. La altitud de densidad mostrada en la ventana es de 5,500 pies. Utilizando un CX-3:",
-    "1. En el menú FLT seleccione Altitud. 2. Introduzca una PAIt de 6,000 FT y OAT de 30º F para obtener una DAIt de 5,494 FT o aproximadamente 5,500 pies."
+    "1. En el menú FLT seleccione Altitud. 2. Introduzca una PAlt de 6,000 FT y OAT de 30º F para obtener una DAlt de 5,494 FT o aproximadamente 5,500 pies."
    ],
    "review": false
   },
