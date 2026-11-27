@@ -421,12 +421,83 @@ $themeBtn.onclick = () => {
 if (mq && mq.addEventListener) mq.addEventListener('change', paintThemeBtn);
 paintThemeBtn();
 
+/* ---------- instalar en el celular ---------- */
+let deferredPrompt = null;
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredPrompt = e; if (location.hash.startsWith('#/instalar')) renderInstall(); });
+window.addEventListener('appinstalled', () => { deferredPrompt = null; announce('App instalada'); });
+const standalone = () => (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+const ua = navigator.userAgent || '';
+const isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const isAndroid = /Android/i.test(ua);
+const SHARE_IC = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 11H5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+const PLUS_IC = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v8M8 12h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+const DOTS_IC = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2" fill="currentColor"/><circle cx="12" cy="12" r="2" fill="currentColor"/><circle cx="12" cy="19" r="2" fill="currentColor"/></svg>';
+function appUrl() { return location.origin + location.pathname.replace(/index\.html$/, ''); }
+function renderInstall() {
+  stopTimer();
+  const url = appUrl();
+  const ios = `<section class="platform ${isIOS ? 'mine' : ''}" aria-labelledby="h-ios"><h2 id="h-ios">iPhone o iPad${isIOS ? '<span class="badge-mine">Tu dispositivo</span>' : ''}</h2>
+    <ol class="steps">
+      <li>Abre este enlace en <b>Safari</b>. En otros navegadores de iPhone la opción puede no aparecer.</li>
+      <li>Toca el botón <span class="kbd">${SHARE_IC} Compartir</span>, en la barra de abajo o al lado de la dirección.</li>
+      <li>Desliza hacia abajo y toca <span class="kbd">${PLUS_IC} Agregar a inicio</span>.</li>
+      <li>Confirma el nombre "Estudio PCA" y toca <b>Agregar</b>.</li>
+    </ol>
+    <p class="small muted" style="margin:0">En iPhone, la app instalada guarda su progreso aparte del de Safari. Estudia siempre desde el ícono para no dividir tu avance.</p></section>`;
+  const android = `<section class="platform ${isAndroid ? 'mine' : ''}" aria-labelledby="h-and"><h2 id="h-and">Android${isAndroid ? '<span class="badge-mine">Tu dispositivo</span>' : ''}</h2>
+    <ol class="steps">
+      <li>Abre este enlace en <b>Chrome</b>.</li>
+      <li>Toca el menú <span class="kbd">${DOTS_IC} Más</span>, arriba a la derecha.</li>
+      <li>Toca <b>Instalar app</b> o <b>Agregar a la pantalla principal</b>.</li>
+      <li>Confirma con <b>Instalar</b>. El ícono aparece en tu pantalla de inicio.</li>
+    </ol></section>`;
+  const desktop = `<section class="platform ${!isIOS && !isAndroid ? 'mine' : ''}" aria-labelledby="h-pc"><h2 id="h-pc">Computador${!isIOS && !isAndroid ? '<span class="badge-mine">Tu dispositivo</span>' : ''}</h2>
+    <ol class="steps">
+      <li>En Chrome o Edge, busca el ícono de instalar al final de la barra de direcciones.</li>
+      <li>Haz clic en <b>Instalar</b>. La app queda en tu menú de aplicaciones.</li>
+    </ol></section>`;
+  const order = isIOS ? [ios, android, desktop] : isAndroid ? [android, ios, desktop] : [desktop, ios, android];
+  $main.innerHTML = `
+    <p><a href="#/" class="small">‹ Inicio</a></p>
+    <h1>Instala la app en tu celular</h1>
+    <p class="lead">Queda con su propio ícono en la pantalla de inicio, abre a pantalla completa y funciona sin conexión después de la primera visita.</p>
+    ${standalone() ? '<p class="note">Ya estás usando la app instalada.</p>' : ''}
+    ${deferredPrompt ? '<p><button class="btn btn-primary" id="doInstall" type="button">Instalar ahora</button></p>' : ''}
+    <div class="share-box">
+      <div class="qr" id="qr" aria-hidden="true" hidden></div>
+      <div><p class="small muted" style="margin:0 0 4px">${isIOS || isAndroid ? 'Enlace de la app' : 'Escanea el código con la cámara del celular o abre este enlace:'}</p>
+        <p class="url" style="margin:0 0 12px" id="appUrl">${esc(url)}</p>
+        <button class="btn btn-outline" id="copyUrl" type="button">Copiar enlace</button></div>
+    </div>
+    ${order.join('')}`;
+  const di = document.getElementById('doInstall');
+  if (di) di.onclick = async () => { deferredPrompt.prompt(); const r = await deferredPrompt.userChoice.catch(() => null); deferredPrompt = null; renderInstall(); if (r && r.outcome === 'accepted') announce('Instalando la app'); };
+  document.getElementById('copyUrl').onclick = async ev => {
+    const b = ev.currentTarget;
+    try { await navigator.clipboard.writeText(url); b.textContent = 'Enlace copiado'; announce('Enlace copiado'); }
+    catch (e) { const r = document.createRange(); r.selectNodeContents(document.getElementById('appUrl')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Enlace seleccionado, cópialo'; }
+  };
+  if (!isIOS && !isAndroid) drawQR(url);
+}
+function drawQR(url) {
+  const box = document.getElementById('qr'); if (!box) return;
+  const go = () => { try { const q = window.qrcode(0, 'M'); q.addData(url); q.make(); box.innerHTML = q.createSvgTag({ cellSize: 4, margin: 2, scalable: true }); box.hidden = false; } catch (e) {} };
+  if (window.qrcode) return go();
+  const s = document.createElement('script');
+  s.src = 'vendor/qrcode.js';
+  s.onload = go; document.head.appendChild(s);
+}
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
+}
+
 /* ---------- rutas ---------- */
 function renderRoute() {
   const h = location.hash || '#/';
   if (!DATA) return;
   if (h.startsWith('#/practica')) { if (session && session.mode === 'practice') renderQuestion(); else renderPracticeSetup(); }
   else if (h.startsWith('#/repaso')) { if (session && session.mode === 'review') renderQuestion(); else startReview(); }
+  else if (h.startsWith('#/instalar')) renderInstall();
   else if (h.startsWith('#/simulacro')) { if (lastResult && !exam && h === '#/simulacro/resultado') renderExamResult(); else { lastResult = null; renderExamIntro(); } }
   else { session = null; renderHome(); }
   if (!h.startsWith('#/simulacro')) stopTimer();
